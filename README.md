@@ -1,10 +1,9 @@
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yuanpengtu&title_color=FFFFFF&icon_color=CC5160&text_color=&bg_color=87CEEB&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+## Hi there, I'm Yuanpeng Tu 👋
 
- 
-Contact Me:
+[![Yuanpeng's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=yuanpengtu&show_icons=true&title_color=143753&icon_color=AC3048&text_color=143753&bg_color=87CEEB&hide_border=true&number_format=long)](https://github.com/yuanpengtu)
 
-✉ Email: tjtuyuanpeng@gmail.com
+### Contact Me
 
-✧ Website: https://yuanpengtu.github.io/
-
-✧ Google Scholar: https://scholar.google.com.sg/citations?hl=zh-CN&pli=1&user=a70oH2wAAAAJ
+- ✉️ **Email:** [tjtuyuanpeng@gmail.com](mailto:tjtuyuanpeng@gmail.com)
+- 🌐 **Website:** [Personal Homepage](https://yuanpengtu.github.io/)
+- 🎓 **Google Scholar:** [Publications](https://scholar.google.com/citations?user=a70oH2wAAAAJ)
